@@ -22,6 +22,7 @@ def astar(start_cell: NavMeshCell, end_cell: NavMeshCell) -> list[NavMeshCell] |
         list[NavMeshCell] | None: A list of NavMeshCells (representing the shortest path) or None
             if there is no valid path between the two locations.
     """
+    # TODO: Replace this dummy return with the correct code!
     return None
 
 
